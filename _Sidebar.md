@@ -1,1 +1,2 @@
-![Germania (2)](https://github.com/user-attachments/assets/f8675224-c779-4654-8a18-877411286300)
+
+![Germania (3) (1)](https://github.com/user-attachments/assets/6ab13644-1cdf-40c3-b9b6-d6845018efbc)
