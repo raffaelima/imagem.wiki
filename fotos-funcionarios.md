@@ -12,5 +12,5 @@
 
 ![claudio (1) (2)](https://github.com/user-attachments/assets/0b64f4fc-e812-4db7-adac-23de150ccaa0)
 
+![AnaSaraiva](https://github.com/user-attachments/assets/10ef07d5-190e-4cbf-b3cf-cf57392f6f35)
 
-![AnaPaula](https://github.com/user-attachments/assets/593374f3-1e3a-4c59-a5b3-f851e4cf0d8d)
